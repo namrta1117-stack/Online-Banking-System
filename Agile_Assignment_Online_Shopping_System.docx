@@ -1,0 +1,12 @@
+1. Stakeholder Identification
+
+A stakeholder is an individual or group involved in or affected by the development and operation of the Online Shopping System.
+Sr. No.	Stakeholder	Role	Responsibility
+1	Customer	End User	Browse products, add items to cart, place orders, and make payments.
+2	Admin	System Administrator	Manage users, products, orders, and monitor system activities.
+3	Seller	Product Provider	Add products, update prices, manage stock, and process orders.
+4	Developer	Software Developer	Design, develop, test, and maintain the shopping application.
+5	Project Manager	Project Coordinator	Manage project timelines, assign tasks, and coordinate the development team.
+6	Payment Gateway	Payment Service Provider	Process online payments securely and provide transaction status.
+7	Delivery Partner	Logistics Provider	Deliver purchased products to customers
+
