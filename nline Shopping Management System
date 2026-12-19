@@ -1,0 +1,97 @@
+1. Acceptance Criteria (Given–When–Then Framework)
+
+Acceptance criteria define the conditions that a user story must satisfy to be considered successfully completed.
+US01: Customer Registration
+
+    Given: The customer is on the registration page.
+    When: The customer enters valid details and clicks the Register button.
+    Then: The system should create a new account and display a successful registration message.
+
+US02: Customer Login
+
+    Given: The customer has an existing account.
+    When: The customer enters a valid username and password and clicks the Login button.
+    Then: The system should verify the credentials and redirect the customer to the home page.
+
+US03: Search Products
+
+    Given: The customer is on the shopping website.
+    When: The customer enters a product name in the search bar.
+    Then: The system should display relevant products matching the search.
+
+US04: Add Products to Cart
+
+    Given: The customer has selected a product.
+    When: The customer clicks the Add to Cart button.
+    Then: The selected product should be added to the shopping cart with the correct price and quantity.
+
+US05: Online Payment
+
+    Given: The customer has added products to the cart and proceeded to checkout.
+    When: The customer completes the payment using a supported payment method.
+    Then: The system should confirm the transaction and generate an order confirmation.
+
+US06: Track Orders
+
+    Given: The customer has successfully placed an order.
+    When: The customer opens the My Orders section.
+    Then: The system should display the current order status and delivery information.
+
+US07: Manage Products
+
+    Given: The admin is logged into the admin dashboard.
+    When: The admin adds, updates, or deletes product information.
+    Then: The system should save the changes and display the updated product information.
+
+US08: Manage Inventory
+
+    Given: The seller is logged into the seller dashboard.
+    When: The seller updates the stock quantity of a product.
+    Then: The system should update the inventory and display the latest stock availability.
+
+US09: Update Delivery Status
+
+    Given: The delivery partner is logged into the delivery system.
+    When: The delivery partner updates the order status.
+    Then: The system should save the updated status and make it visible to the customer.
+
+US10: Product Ratings and Reviews
+
+    Given: The customer has purchased and received a product.
+    When: The customer submits a rating and review.
+    Then: The system should save and display the submitted review.
+
+2. Definition of Ready (DoR)
+
+Definition of Ready (DoR) is a checklist used by the Agile team to ensure that a user story is properly prepared before development begins.
+DoR Checklist
+Sr. No.	Checklist Points	Description
+1	Clear User Story	The user story must be clearly written and understandable.
+2	Acceptance Criteria	Acceptance criteria must be defined for the user story.
+3	Business Value	The purpose and benefits of the user story must be identified.
+4	Estimation	The development team must estimate the effort required.
+5	Dependencies	All dependencies related to the user story must be identified.
+6	Requirements	All necessary functional requirements must be available.
+7	Team Understanding	All team members must understand the user story.
+Importance of DoR
+
+    Avoids confusion during development.
+    Ensures requirements are clear.
+    Reduces development delays.
+    Helps the team plan work effectively.
+    Improves team productivity.
+
+Conclusion: A user story is considered Ready when it satisfies all the required DoR conditions and can be moved to the To Do column of the Agile board.
+3. Definition of Done (DoD)
+
+Definition of Done (DoD) is a checklist that ensures a user story is completely developed, tested, reviewed, and approved before it is considered finished.
+DoD Checklist
+Sr. No.	Checklist Points	Description
+1	Development Completed	All required coding and implementation work must be completed.
+2	Code Review	The code must be reviewed and approved by another developer.
+3	Testing Completed	All required test cases must pass successfully.
+4	Acceptance Criteria	All acceptance criteria must be satisfied.
+5	Bug Fixing	All critical and major identified bugs must be fixed.
+6	Documentation	Technical and user documentation must be updated.
+7	Integration	The developed feature must work correctly with the existing system.
+8	Final Approval	The product owner must review and approve the completed functionality.
